@@ -7,7 +7,7 @@ SQL analysis of 6,112 real Amazon delivery routes. Built with DuckDB. The questi
 ## Why a UK angle
 There is no public UK dataset of delivery routes at this level of detail. The Amazon dataset is the largest open one, so this project uses it to answer UK questions. London studies have found that walking from the van takes up most of a parcel driver's round, so time at each stop and failed deliveries matter as much as driving distance.
 
-> Work in progress. Day 1 of 4: load and check the data.
+> Work in progress. Day 2 of 4: failed deliveries.
 
 ## Data
 [2021 Amazon Last Mile Routing Research Challenge](https://registry.opendata.aws/amazon-last-mile-challenges/) (training set). 2018 routes from Los Angeles, Seattle, Chicago, Boston and Austin. Public data. Route and package IDs are randomised and locations are obscured. Licence: CC BY-NC 4.0.
@@ -39,6 +39,7 @@ src/build_db.py          stream nested JSON into flat tables, load into DuckDB
 src/db.py                run named queries from sql/
 sql/00_schema.sql        table definitions
 sql/01_data_checks.sql   Day 1 queries
+sql/02_failed_deliveries.sql  Day 2 queries
 notebooks/               one notebook per day
 ```
 
