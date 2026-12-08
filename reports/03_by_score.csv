@@ -1,0 +1,4 @@
+route_score,routes,stops,packages,zones,zone_revisits,median_revisits,metres_per_stop,service_hours,van_fill_pct,fail_pct
+High,2718,139.6,239.7,20.0,0.84,0.0,172.0,4.68,74.6,0.9
+Medium,3292,153.0,237.2,20.1,0.84,0.0,205.0,4.38,73.6,0.7
+Low,102,150.3,242.7,20.2,0.69,0.0,192.0,4.74,73.2,0.74
